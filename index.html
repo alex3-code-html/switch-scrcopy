@@ -94,16 +94,16 @@
 <body>
 
   <div id="toolbar">
-    <button class="btn active" id="mode-click" onclick="setMode('click')">👆 Clic gauche</button>
-    <button class="btn" id="mode-dclick" onclick="setMode('dclick')">👆👆 Double-clic</button>
-    <button class="btn" id="mode-rclick" onclick="setMode('rclick')">🖱️ Clic droit</button>
-    <button class="btn" onclick="sendAction({type:'scroll', dy:300})">⬆️ Haut</button>
-    <button class="btn" onclick="sendAction({type:'scroll', dy:-300})">⬇️ Bas</button>
-    <button class="btn" onclick="sendAction({type:'key', key:'win'})">🪟 Win</button>
+    <button class="btn active" id="mode-click" onclick="setMode('click')">Clic gauche</button>
+    <button class="btn" id="mode-dclick" onclick="setMode('dclick')">Double-clic</button>
+    <button class="btn" id="mode-rclick" onclick="setMode('rclick')">Clic droit</button>
+    <button class="btn" onclick="sendAction({type:'scroll', dy:300})">Haut</button>
+    <button class="btn" onclick="sendAction({type:'scroll', dy:-300})">Bas</button>
+    <button class="btn" onclick="sendAction({type:'key', key:'win'})">Win</button>
     <input type="text" id="text-input" placeholder="Taper du texte ici...">
     <button class="btn" onclick="sendText()">Envoyer</button>
-    <button class="btn" onclick="sendAction({type:'key', key:'enter'})">↵ Entrée</button>
-    <button class="btn" onclick="sendAction({type:'key', key:'backspace'})">⌫</button>
+    <button class="btn" onclick="sendAction({type:'key', key:'enter'})">Entrée</button>
+    <button class="btn" onclick="sendAction({type:'key', key:'backspace'})">Backspace</button>
     <div id="status">● En direct</div>
   </div>
 
